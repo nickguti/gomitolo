@@ -55,6 +55,7 @@ export interface UpdateInfo {
 export function cleanNotes(body: string | null | undefined): string {
   return (body ?? '')
     .replace(/\r/g, '')
+    .split(/\n-{3,}\s*(?:\n|$)/)[0] // tutto ciò che segue una riga "---" non è una novità
     .split('\n')
     .map((l) => l.replace(/^#{1,6}\s*/, '').replace(/^\s*[-*]\s+/, '• ').replace(/\*\*|__|`/g, '').trimEnd())
     .join('\n')

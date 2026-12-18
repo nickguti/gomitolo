@@ -98,7 +98,9 @@ sh(`git push origin ${tag}`);
 
 // release con l'APK allegato
 const notesFile = join(root, 'release', `note-${tag}.md`);
-writeFileSync(notesFile, `${notes}\n\n---\nInstalla l'APK sul tablet; chi ha già Gomitolo lo aggiorna dall'app.\nSHA-256: \`${sha}\`\n`);
+// solo le novità: sono il testo che l'utente legge nella finestra di aggiornamento dell'app
+// (l'impronta SHA-256 la mostra già GitHub accanto al file)
+writeFileSync(notesFile, `${notes}\n`);
 execFileSync('gh', ['release', 'create', tag, apk, '--title', `Gomitolo ${next}`, '--notes-file', notesFile, '--latest'], { cwd: root, stdio: 'inherit' });
 
 console.log(`\n✓ Versione ${next} pubblicata. Chi ha l'app la vedrà alla prossima apertura.\n`);

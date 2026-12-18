@@ -50,6 +50,7 @@ describe('scelta dell\'aggiornamento', () => {
   it('pulisce le note', () => {
     expect(cleanNotes('## Novità\n- **Nuovo** aspetto\n- Corretto `un` errore\n\n\n\nGrazie')).toBe('Novità\n• Nuovo aspetto\n• Corretto un errore\n\nGrazie');
     expect(cleanNotes(null)).toBe('');
+    expect(cleanNotes('- Uno\n- Due\n\n---\nSHA-256: abc')).toBe('• Uno\n• Due');
   });
 });
 
