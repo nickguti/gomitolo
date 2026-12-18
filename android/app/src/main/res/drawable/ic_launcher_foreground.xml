@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Gomitolo: gomitolo terracotta con i fili crema (stesso disegno di public/favicon.svg) -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <group
+        android:scaleX="0.8"
+        android:scaleY="0.8"
+        android:translateX="28.4"
+        android:translateY="25.2">
+        <path
+            android:fillColor="#C8553D"
+            android:pathData="M30,34m-24,0a24,24 0,1 1,48 0a24,24 0,1 1,-48 0" />
+        <path
+            android:strokeColor="#F6F0E8"
+            android:strokeWidth="2.6"
+            android:strokeLineCap="round"
+            android:strokeAlpha="0.85"
+            android:pathData="M10,26c10,-6 30,-6 42,4M8,36c14,-6 32,-4 44,8M14,48c10,-6 26,-6 34,2M22,12c-2,10 0,30 10,44M36,10c-6,10 -6,32 4,46" />
+        <path
+            android:strokeColor="#C8553D"
+            android:strokeWidth="3"
+            android:strokeLineCap="round"
+            android:pathData="M50,18c6,-6 10,-6 12,-2" />
+    </group>
+</vector>
