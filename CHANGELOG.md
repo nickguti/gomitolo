@@ -5,6 +5,7 @@ dell'app quando pubblichi una versione con `npm run release`.
 
 ## Prossima versione
 
+- Aggiornamento di prova: serve solo a controllare che l'app veda le nuove versioni e le installi
 ## 0.2.0 — 2026-12-18
 
 - Nuovo aspetto della lana: ogni punto è una V fatta di due fili, più fitta e realistica
