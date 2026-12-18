@@ -40,4 +40,4 @@ adb install -r Gomitolo-debug.apk
 ```
 
 `-r` aggiorna l'app se è già installata, senza perdere i progetti, purché l'APK sia firmato con la
-stessa chiave (vedi README: "la chiave di firma").
+stessa chiave (vedi [docs/SVILUPPO.md](docs/SVILUPPO.md), "La chiave di firma").

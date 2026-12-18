@@ -305,7 +305,7 @@ Scatti in `docs/screenshots/` (coppa 8/16/16, palla, disco).
   altrimenti gli utenti non possono aggiornare sopra (dovrebbero disinstallare e perdere i progetti).
 - Provare la finestra nel browser (solo sviluppo): `/?versione=0.1.0` simula una versione vecchia.
 - Test: `platform/__tests__/update.test.ts` (versioni, scelta della release, note, controllo online
-  con fetch finto). Il download/installazione nativo non è provato su un dispositivo vero.
+  con fetch finto). Provato su un tablet vero (0.2.0 → 0.2.1): trova l'aggiornamento e lo scarica.
 
 ### Modo di lavorare
 - Subagenti e workflow girano sempre con **Sonnet** (richiesta dell'utente, per la quota).
@@ -336,8 +336,6 @@ Scatti in `docs/screenshots/` (coppa 8/16/16, palla, disco).
   messaggi italiani ("sulla parte 1", "1 resta non lavorato").
 
 ## Problemi aperti
-- Aggiornamento dall'app: mai provato su un tablet vero (download, permesso "installa app", conferma di
-  Android). Il primo aggiornamento reale sarà la prova: se non parte, installare a mano sopra l'APK vecchio.
 - Feedback 2: il corpo delle gambe unite si stringe un po' al centro (i cerchi regolari non valgono
   per i giri delle parti unite, che non sono cerchi). Nel fondo della coppa si vede qualche puntino
   chiaro vicino all'anello. Con pochi punti per giro (palla da 24) le V sono grandi e la palla in
